@@ -33,6 +33,10 @@ pip install -r requirements-dev.txt
 pytest -q
 ```
 
+## v2.0.0
+- Study sessions log with total hours, full JSON `/export` backup
+- Deterministic `/analytics/weekly-plan` (due/weak first, then lowest confidence)
+
 ## Endpoints
 | Method | Path | Purpose |
 |---|---|---|

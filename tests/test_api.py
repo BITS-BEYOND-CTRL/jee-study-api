@@ -21,3 +21,13 @@ def test_mistake_flow():
 def test_readiness():
     data = client.get("/analytics/readiness").json()
     assert data["total_units"] == 54 and "readiness_score" in data
+
+def test_sessions_and_export():
+    r=client.post("/sessions", json={"subject":"Physics","minutes":50,"topic":"Optics"})
+    assert r.status_code==201
+    assert client.get("/sessions").json()["total_minutes"]>=50
+    data=client.get("/export").json()
+    assert len(data["topics"])==54 and "sessions" in data
+def test_weekly_plan():
+    data=client.get("/analytics/weekly-plan?days=7&per_day=6").json()
+    assert len(data["plan"])==7 and len(data["plan"][0]["topics"])<=6
