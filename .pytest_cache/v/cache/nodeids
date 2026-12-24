@@ -1,0 +1,12 @@
+[
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_mistake_flow",
+  "tests/test_api.py::test_mock_total_recalculated",
+  "tests/test_api.py::test_mock_validation",
+  "tests/test_api.py::test_readiness",
+  "tests/test_api.py::test_sessions_and_export",
+  "tests/test_api.py::test_syllabus_54",
+  "tests/test_api.py::test_topics_seeded",
+  "tests/test_api.py::test_update_sets_due_date",
+  "tests/test_api.py::test_weekly_plan"
+]
