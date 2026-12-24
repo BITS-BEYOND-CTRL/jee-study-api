@@ -50,3 +50,7 @@ pytest -q
 | GET | `/analytics/readiness?target=220` | Readiness dashboard data |
 
 Built by **Nilesh Bugalia** · Bikaner, Rajasthan.
+
+
+## APEX standard
+Part of Nilesh Bugalia's 9-project portfolio. Built in public, versioned, documented, and continuously upgraded.
