@@ -1,5 +1,7 @@
 # JEE Study API
 
+> 🌐 **Live website:** not deployed — run locally (see instructions below). Portfolio: [https://bits-beyond-ctrl.github.io/](https://bits-beyond-ctrl.github.io/)
+
 A professional **FastAPI backend** for JEE Main preparation — the server side
 of the JEE Revision Tracker, Formula Vault and mobile app ecosystem.
 
